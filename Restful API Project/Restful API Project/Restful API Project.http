@@ -1,0 +1,6 @@
+@Restful_API_Project_HostAddress = http://localhost:5218
+
+GET {{Restful_API_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
