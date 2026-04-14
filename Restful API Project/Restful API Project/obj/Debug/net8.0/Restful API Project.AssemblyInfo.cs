@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Restful API Project")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6bc3133fc8c6acdd8c0b44a940cd1b2b9ce96be")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfbab3dc1acec24bea96949a737590a1e9c14ff8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Restful API Project")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Restful API Project")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

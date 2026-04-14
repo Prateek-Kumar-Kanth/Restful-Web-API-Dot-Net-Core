@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|solutionrelative:restful api project\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|solutionrelative:restful api project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|solutionrelative:restful api project\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|solutionrelative:restful api project\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|solutionrelative:restful api project\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2F59060D-93F4-4192-954B-27CBA75C4417}|Restful API Project\\Restful API Project.csproj|d:\\learning folder\\git repo\\restful-web-api-dot-net-core\\restful api project\\restful api project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -35,6 +39,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "Restful API Project\\DTO\\UserDto.cs",
+              "ToolTip": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\DTO\\UserDto.cs",
+              "RelativeToolTip": "Restful API Project\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:52:10.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Program.cs",
               "RelativeDocumentMoniker": "Restful API Project\\Program.cs",
@@ -42,38 +59,37 @@
               "RelativeToolTip": "Restful API Project\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-12T09:23:00.007Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-12T09:23:00.007Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "UserController.cs",
               "DocumentMoniker": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Controllers\\UserController.cs",
               "RelativeDocumentMoniker": "Restful API Project\\Controllers\\UserController.cs",
               "ToolTip": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Controllers\\UserController.cs",
               "RelativeToolTip": "Restful API Project\\Controllers\\UserController.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwCcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-12T08:35:58.091Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "UserService.cs",
               "DocumentMoniker": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Services\\UserService.cs",
               "RelativeDocumentMoniker": "Restful API Project\\Services\\UserService.cs",
               "ToolTip": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Services\\UserService.cs",
               "RelativeToolTip": "Restful API Project\\Services\\UserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-12T07:02:37.046Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Users.cs",
               "DocumentMoniker": "D:\\Learning Folder\\GIT Repo\\Restful-Web-API-Dot-Net-Core\\Restful API Project\\Restful API Project\\Models\\Users.cs",
               "RelativeDocumentMoniker": "Restful API Project\\Models\\Users.cs",

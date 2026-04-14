@@ -1,15 +1,15 @@
 [
   {
     "ContainingType": "Restful_API_Project.Controllers.UserController",
-    "Method": "Index",
+    "Method": "CreateUser",
     "RelativePath": "api/User",
     "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "User",
-        "Type": "Restful_API_Project.Models.Users",
+        "Name": "UserDto",
+        "Type": "Restful_API_Project.DTO.UserDto",
         "IsRequired": true
       }
     ],
