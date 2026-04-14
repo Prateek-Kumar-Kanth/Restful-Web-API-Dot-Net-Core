@@ -1,0 +1,22 @@
+Restful API Git Repo
+Branches: - 
+	1. main
+	2. BranchConStrConfiguration
+
+
+1. main: - simple project with database connectivity in service class directly
+2. BranchConStrConfiguration: - Same project but now Connection Strting is got setup in config file
+
+
+BranchConStrConfiguration:-
+	Step 1: Add Connection String in Config File that is appsetting.json
+	Step 2: Every Service must have a constructor having IConfiguration as a parameter. (Because we use Connection String in Service)
+	Step 3: Every Controller must have Service class (related to that controller) as a parameter in contructor.
+	Step 4: we need to add service as DI in Program.cs like this
+			builder.Services.AddScoped<UserService>();
+	Step 5: - Now use connection string in Service class as 
+			string ConStr = _configuration.GetConnectionString("ConStr");
+	Step 6: Now in Constructor we cannot use obj of Service class like this
+			UserService service = new UserService();
+			because UserService need IConfiguration obj and we cannot do this because it is based on DI
+			So we will create Constructor in this having UserService obj

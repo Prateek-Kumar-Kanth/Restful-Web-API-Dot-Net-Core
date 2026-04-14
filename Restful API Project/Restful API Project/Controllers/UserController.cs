@@ -9,6 +9,11 @@ namespace Restful_API_Project.Controllers
     [ApiController]
     public class UserController : ControllerBase
     {
+        private UserService _UserService;
+        public UserController(UserService User) 
+        {
+            _UserService = User;
+        }
         [HttpPost]
         public IActionResult Index(Users User)
         {
@@ -16,8 +21,8 @@ namespace Restful_API_Project.Controllers
             {
                 return BadRequest();
             }
-            UserService service = new UserService();
-            bool Result = service.CreateRecord(User);
+            
+            bool Result = _UserService.CreateRecord(User);
             if (Result)
                 return Ok("New Record Added");
             else

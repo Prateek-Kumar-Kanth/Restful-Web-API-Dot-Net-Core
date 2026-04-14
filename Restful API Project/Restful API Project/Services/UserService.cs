@@ -1,15 +1,21 @@
 ﻿using Microsoft.Data.SqlClient;
+using Microsoft.Extensions.Configuration;
 using Restful_API_Project.Models;
 namespace Restful_API_Project.Services
 
 {
     public class UserService
     {
+        private IConfiguration _Configuration;
+        public UserService(IConfiguration Config) 
+        {
+            _Configuration = Config;
+        }
         public bool CreateRecord(Users user)
         {
 
-            string ConStr = "Data Source=DESKTOP-QA6D9NP\\SQLEXPRESS;Initial Catalog=RestfulDB;Integrated Security=true;TrustServerCertificate=True;";
-            
+             string ConStr = _Configuration.GetConnectionString("ConStr");
+
             using (SqlConnection Conn = new SqlConnection(ConStr))
             {
                 Conn.Open();
